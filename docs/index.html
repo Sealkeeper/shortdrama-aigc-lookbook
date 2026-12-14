@@ -1,0 +1,1756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ELENA VANCE — 9:16 Vertical Short-Drama AIGC Character Consistency Lookbook</title>
+  <meta name="description" content="Production-grade 9:16 vertical North American corporate thriller short-drama AIGC storyboard & character consistency lookbook powered by Nano Banana." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0d12'/%3E%3Cpolygon points='32,12 52,48 12,48' fill='none' stroke='%23d4af63' stroke-width='4.5' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #08090c;
+      --bg-elev: #101218;
+      --bg-card: #13161e;
+      --bg-card-hover: #181c26;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(212, 175, 99, 0.42);
+      --text: #f3f4f6;
+      --text-muted: #9ca3af;
+      --text-dim: #6b7280;
+      --gold: #d4af63;
+      --gold-soft: rgba(212, 175, 99, 0.14);
+      --emerald: #34d399;
+      --emerald-soft: rgba(52, 211, 153, 0.13);
+      --crimson: #f87171;
+      --crimson-soft: rgba(248, 113, 113, 0.12);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-card: 0 18px 48px rgba(0, 0, 0, 0.48);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
+      --font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--text);
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      background:
+        radial-gradient(900px 460px at 14% -4%, rgba(212, 175, 99, 0.09), transparent 62%),
+        radial-gradient(840px 520px at 88% 6%, rgba(45, 96, 155, 0.11), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      background: rgba(8, 9, 12, 0.82);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      background: linear-gradient(145deg, rgba(212, 175, 99, 0.2), rgba(212, 175, 99, 0.04));
+      border: 1px solid var(--border-strong);
+    }
+
+    .brand-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.02);
+      transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+    }
+
+    .nav-pill:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+      background: var(--gold-soft);
+    }
+
+    .nav-pill--accent {
+      color: #111318;
+      background: var(--gold);
+      border-color: var(--gold);
+    }
+
+    .nav-pill--accent:hover {
+      background: #e2be74;
+      color: #090a0d;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 46px 0 32px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: var(--gold-soft);
+      border: 1px solid rgba(212, 175, 99, 0.28);
+      margin-bottom: 16px;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 10px var(--emerald);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+      gap: 28px;
+      align-items: end;
+    }
+
+    .hero h1 {
+      margin: 0 0 14px;
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.8vw, 3.25rem);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero-lead {
+      margin: 0;
+      max-width: 660px;
+      font-size: 1rem;
+      color: var(--text-muted);
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .metric-card {
+      padding: 15px 16px;
+      border-radius: var(--radius-md);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+    }
+
+    .metric-label {
+      font-size: 0.71rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-dim);
+      margin-bottom: 4px;
+    }
+
+    .metric-value {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .metric-value .ok {
+      color: var(--emerald);
+    }
+
+    .metric-sub {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Section Header */
+    .section {
+      padding: 26px 0 36px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .section-kicker {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .toolbar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 13px;
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+    }
+
+    .btn-ghost.is-active {
+      color: #0b0d12;
+      background: var(--gold);
+      border-color: var(--gold);
+    }
+
+    /* 4-Shot 9:16 Gallery Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .shot-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      border-radius: var(--radius-lg);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      box-shadow: var(--shadow-card);
+    }
+
+    .shot-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(212, 175, 99, 0.45);
+    }
+
+    .shot-card.is-selected {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 1px var(--gold), 0 22px 54px rgba(0, 0, 0, 0.62);
+    }
+
+    .shot-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      background: #0b0c10;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .shot-frame img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .shot-card:hover .shot-frame img {
+      transform: scale(1.025);
+    }
+
+    .shot-badge-row {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      pointer-events: none;
+    }
+
+    .badge-dark {
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 0.69rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(8, 9, 12, 0.76);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .badge-gold {
+      color: var(--gold);
+      border-color: rgba(212, 175, 99, 0.45);
+    }
+
+    .zoom-fab {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      z-index: 4;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(8, 9, 12, 0.78);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .zoom-fab:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #090a0d;
+      transform: scale(1.06);
+    }
+
+    /* 9:16 Safe-Zone Overlay */
+    .safezone-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+
+    body.show-safezones .safezone-overlay {
+      opacity: 1;
+    }
+
+    .sz-bottom {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 18%;
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(248, 113, 113, 0.18),
+        rgba(248, 113, 113, 0.18) 6px,
+        rgba(248, 113, 113, 0.06) 6px,
+        rgba(248, 113, 113, 0.06) 12px
+      );
+      border-top: 1px dashed rgba(248, 113, 113, 0.75);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #fecaca;
+    }
+
+    .sz-rail {
+      position: absolute;
+      top: 42%;
+      right: 0;
+      bottom: 18%;
+      width: 14%;
+      background: rgba(212, 175, 99, 0.16);
+      border-left: 1px dashed rgba(212, 175, 99, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      writing-mode: vertical-rl;
+      font-size: 0.58rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #fde68a;
+    }
+
+    .sz-eyes {
+      position: absolute;
+      top: 32%;
+      left: 8%;
+      right: 8%;
+      height: 20%;
+      border: 1px dashed rgba(52, 211, 153, 0.7);
+      border-radius: 6px;
+    }
+
+    .shot-meta {
+      padding: 15px 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .shot-title {
+      margin: 0;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .shot-desc {
+      margin: 0;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .shot-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .tag-chip {
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.69rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+    }
+
+    .shot-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 10px;
+    }
+
+    .shot-btn {
+      flex: 1;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .shot-btn:hover {
+      border-color: var(--border-strong);
+      background: var(--gold-soft);
+      color: #ffffff;
+    }
+
+    .shot-card.is-selected .shot-btn--primary {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #090a0d;
+    }
+
+    /* Director's Inspector Panel */
+    .inspector {
+      display: grid;
+      grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+      gap: 24px;
+      padding: 24px;
+      border-radius: var(--radius-lg);
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-card);
+    }
+
+    .inspector-preview {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .inspector-thumb {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: #0b0c10;
+      cursor: pointer;
+    }
+
+    .inspector-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .inspector-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .tab-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+
+    .tab-btn.is-active {
+      color: #0b0d12;
+      background: var(--gold);
+      border-color: var(--gold);
+    }
+
+    .inspector-body {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .inspector-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .inspector-header h3 {
+      margin: 0 0 4px;
+      font-size: 1.25rem;
+      color: #ffffff;
+    }
+
+    .inspector-header p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .spec-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .spec-box {
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+    }
+
+    .spec-box span {
+      display: block;
+      font-size: 0.67rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-dim);
+      margin-bottom: 3px;
+    }
+
+    .spec-box strong {
+      font-size: 0.84rem;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Accordion Prompt Blocks */
+    .accordion-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .acc-item {
+      border-radius: var(--radius-md);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .acc-trigger {
+      width: 100%;
+      padding: 13px 16px;
+      background: transparent;
+      border: 0;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .acc-trigger:hover {
+      background: rgba(255, 255, 255, 0.025);
+    }
+
+    .acc-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .acc-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .acc-dot--gold { background: var(--gold); }
+    .acc-dot--blue { background: #60a5fa; }
+    .acc-dot--red { background: var(--crimson); }
+    .acc-dot--green { background: var(--emerald); }
+
+    .acc-chevron {
+      flex-shrink: 0;
+      color: var(--text-muted);
+      transition: transform 0.2s ease;
+    }
+
+    .acc-item.is-open .acc-chevron {
+      transform: rotate(180deg);
+    }
+
+    .acc-panel {
+      display: none;
+      padding: 0 16px 15px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .acc-item.is-open .acc-panel {
+      display: block;
+    }
+
+    .code-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin: 11px 0 8px;
+    }
+
+    .code-hint {
+      font-size: 0.72rem;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+    }
+
+    .copy-btn {
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--gold);
+      background: var(--gold-soft);
+      border: 1px solid rgba(212, 175, 99, 0.35);
+      transition: all 0.18s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--gold);
+      color: #090a0d;
+    }
+
+    .prompt-code {
+      margin: 0;
+      padding: 13px 14px;
+      border-radius: var(--radius-sm);
+      background: #090b10;
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      font-family: var(--font-mono);
+      font-size: 0.79rem;
+      line-height: 1.6;
+      color: #e5e7eb;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .i2v-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .i2v-box {
+      padding: 11px 13px;
+      border-radius: var(--radius-sm);
+      background: #090b10;
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .i2v-box label {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      margin-bottom: 4px;
+    }
+
+    .i2v-box p {
+      margin: 0;
+      font-size: 0.81rem;
+      color: #d1d5db;
+      line-height: 1.48;
+    }
+
+    /* Consistency Telemetry Matrix */
+    .qa-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .qa-card {
+      padding: 20px;
+      border-radius: var(--radius-md);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .qa-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .qa-title {
+      margin: 0;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .qa-pill {
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--emerald);
+      background: var(--emerald-soft);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      white-space: nowrap;
+    }
+
+    .qa-card p {
+      margin: 0;
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+
+    .qa-bar {
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07);
+      overflow: hidden;
+      margin-top: auto;
+    }
+
+    .qa-bar > span {
+      display: block;
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--gold), var(--emerald));
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 28px;
+      padding: 26px 0 42px;
+      border-top: 1px solid var(--border);
+      color: var(--text-dim);
+      font-size: 0.8rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(4, 5, 8, 0.92);
+      backdrop-filter: blur(12px);
+    }
+
+    .lightbox.is-open {
+      display: flex;
+    }
+
+    .lightbox-dialog {
+      width: 100%;
+      max-width: 980px;
+      max-height: 92vh;
+      display: grid;
+      grid-template-columns: minmax(0, 410px) minmax(0, 1fr);
+      gap: 22px;
+      padding: 20px;
+      border-radius: var(--radius-lg);
+      background: var(--bg-elev);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.78);
+      overflow-y: auto;
+    }
+
+    .lightbox-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      max-height: 78vh;
+      margin: 0 auto;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: #000;
+    }
+
+    .lightbox-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .lightbox-side {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .lightbox-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lightbox-close {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      font-size: 1.1rem;
+      display: grid;
+      place-items: center;
+    }
+
+    .lightbox-close:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #090a0d;
+    }
+
+    .lightbox-nav {
+      display: flex;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 10px;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1080px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .inspector {
+        grid-template-columns: 1fr;
+      }
+      .inspector-preview {
+        max-width: 320px;
+        margin: 0 auto;
+        width: 100%;
+      }
+      .qa-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        padding: 0 16px;
+      }
+      .hero {
+        padding: 30px 0 22px;
+      }
+      .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .spec-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .i2v-grid {
+        grid-template-columns: 1fr;
+      }
+      .qa-grid {
+        grid-template-columns: 1fr;
+      }
+      .inspector {
+        padding: 16px;
+      }
+      .lightbox-dialog {
+        grid-template-columns: 1fr;
+        padding: 14px;
+      }
+      .lightbox-media {
+        max-height: 52vh;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <polygon points="12,3 22,20 2,20" stroke="#d4af63" stroke-width="2.2" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <div>
+          <div class="brand-title">Elena Vance · Lookbook</div>
+          <div class="brand-sub">9:16 Vertical Short-Drama AIGC Storyboard</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-pill" href="#storyboard">4-Shot Gallery</a>
+        <a class="nav-pill" href="#inspector">Prompt &amp; I2V Spec</a>
+        <a class="nav-pill" href="#qa-matrix">Consistency QA</a>
+        <a class="nav-pill nav-pill--accent" href="https://github.com/Sealkeeper/shortdrama-aigc-lookbook/blob/main/docs/CONSISTENCY_BIBLE.md" target="_blank" rel="noopener noreferrer">Consistency Bible ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Nano Banana Reference-Anchored Pipeline · 9:16 Prestige Corporate Thriller
+        </div>
+        <div class="hero-grid">
+          <div>
+            <h1>One Locked Protagonist.<br /><span>Four Cinema-Grade Vertical Beats.</span></h1>
+            <p class="hero-lead">
+              A production storyboard &amp; character-consistency showcase engineered for North American vertical short dramas.
+              Shot 01 anchors <strong>Elena Vance</strong>’s facial geometry, low bun, pearl studs, tailored charcoal blazer, and signature brushed-gold hollow triangular lapel pin—carrying identical continuity across exterior rain lighting, over-the-shoulder prop reveals, and multi-character confrontation blocking.
+            </p>
+          </div>
+          <div class="hero-metrics" aria-label="Key production metrics">
+            <div class="metric-card">
+              <div class="metric-label">Character Lock</div>
+              <div class="metric-value"><span class="ok">4 / 4</span> Verified</div>
+              <div class="metric-sub">Face, bun, pearl studs &amp; gold lapel pin</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">Aspect &amp; Framing</div>
+              <div class="metric-value">9 : 16 Master</div>
+              <div class="metric-sub">35mm anamorphic · Mobile safe-zone</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">Visual Hygiene</div>
+              <div class="metric-value"><span class="ok">0</span> Artifacts</div>
+              <div class="metric-sub">No text, watermark, or finger defects</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">Motion Handoff</div>
+              <div class="metric-value">I2V Ready</div>
+              <div class="metric-sub">Start/End frame camera &amp; acting curves</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="storyboard">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">01 · Vertical Storyboard Sequence</div>
+            <h2 class="section-title">4-Shot Character Consistency Gallery</h2>
+          </div>
+          <div class="toolbar">
+            <button type="button" class="btn-ghost" id="toggleSafezoneBtn" aria-pressed="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="6" y="2" width="12" height="20" rx="2" />
+                <line x1="6" y1="17" x2="18" y2="17" />
+              </svg>
+              Toggle 9:16 Subtitle Safe-Zone
+            </button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="inspector">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">02 · Director’s Breakdown &amp; Prompt Spec</div>
+            <h2 class="section-title">Anchor Prompt, Negative Lexicon &amp; I2V Parameters</h2>
+          </div>
+          <div class="toolbar">
+            <button type="button" class="btn-ghost" id="toggleAllAccBtn">Expand All Panels</button>
+          </div>
+        </div>
+
+        <div class="inspector-tabs" id="inspectorTabs" role="tablist" aria-label="Select storyboard shot"></div>
+
+        <div class="inspector" id="inspectorPanel">
+          <div class="inspector-preview">
+            <div class="inspector-thumb" id="inspectorThumb" title="Click to open full-screen lightbox">
+              <img id="inspectorImg" src="assets/shot_01_boardroom.webp" alt="Selected storyboard frame" />
+              <div class="safezone-overlay">
+                <div class="sz-eyes"></div>
+                <div class="sz-rail">UI RAIL</div>
+                <div class="sz-bottom">SUBTITLE ZONE (18%)</div>
+              </div>
+              <button type="button" class="zoom-fab" id="inspectorZoomBtn" aria-label="Zoom selected shot">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="20" y1="20" x2="16.2" y2="16.2" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </button>
+            </div>
+            <button type="button" class="btn-ghost" id="openLightboxFromInspector">Open High-Res Lightbox View</button>
+          </div>
+
+          <div class="inspector-body">
+            <div class="inspector-header">
+              <div>
+                <h3 id="inspTitle">Shot 01 — High-Rise Boardroom Confrontation</h3>
+                <p id="inspSubtitle">Master Identity Anchor · Cool Twilight Manhattan Skyscraper</p>
+              </div>
+              <span class="qa-pill" id="inspStatus">QA PASS · 10/10</span>
+            </div>
+
+            <div class="spec-strip" id="inspSpecs"></div>
+
+            <div class="accordion-stack" id="accordionStack">
+              <div class="acc-item is-open" data-acc="anchor">
+                <button type="button" class="acc-trigger" aria-expanded="true">
+                  <span class="acc-title-wrap">
+                    <span class="acc-dot acc-dot--gold"></span>
+                    Character Anchor Prompt (Immutable Core + Reference Lock)
+                  </span>
+                  <svg class="acc-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="acc-panel">
+                  <div class="code-toolbar">
+                    <span class="code-hint">Canonical Character Lock · CHAR_ELENA_VANCE_V1</span>
+                    <button type="button" class="copy-btn" data-copy-target="promptAnchorCode">Copy Prompt</button>
+                  </div>
+                  <pre class="prompt-code" id="promptAnchorCode"></pre>
+                </div>
+              </div>
+
+              <div class="acc-item" data-acc="scene">
+                <button type="button" class="acc-trigger" aria-expanded="false">
+                  <span class="acc-title-wrap">
+                    <span class="acc-dot acc-dot--blue"></span>
+                    Scene, Lens &amp; Lighting Delta Prompt
+                  </span>
+                  <svg class="acc-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="acc-panel">
+                  <div class="code-toolbar">
+                    <span class="code-hint">Shot-Specific Environment, Blocking &amp; Color Science</span>
+                    <button type="button" class="copy-btn" data-copy-target="promptSceneCode">Copy Scene Delta</button>
+                  </div>
+                  <pre class="prompt-code" id="promptSceneCode"></pre>
+                </div>
+              </div>
+
+              <div class="acc-item" data-acc="negative">
+                <button type="button" class="acc-trigger" aria-expanded="false">
+                  <span class="acc-title-wrap">
+                    <span class="acc-dot acc-dot--red"></span>
+                    Negative Prompt &amp; Anti-Artifact Guardrails
+                  </span>
+                  <svg class="acc-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="acc-panel">
+                  <div class="code-toolbar">
+                    <span class="code-hint">Zero-Tolerance Exclusion Lexicon</span>
+                    <button type="button" class="copy-btn" data-copy-target="promptNegCode">Copy Negative</button>
+                  </div>
+                  <pre class="prompt-code" id="promptNegCode"></pre>
+                </div>
+              </div>
+
+              <div class="acc-item" data-acc="i2v">
+                <button type="button" class="acc-trigger" aria-expanded="false">
+                  <span class="acc-title-wrap">
+                    <span class="acc-dot acc-dot--green"></span>
+                    I2V First/Last Frame Motion &amp; Camera Parameters
+                  </span>
+                  <svg class="acc-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="acc-panel">
+                  <div class="i2v-grid" id="i2vGrid"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="qa-matrix">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">03 · Production Audit Telemetry</div>
+            <h2 class="section-title">5-Gate Character Consistency Verification</h2>
+          </div>
+        </div>
+
+        <div class="qa-grid">
+          <article class="qa-card">
+            <div class="qa-head">
+              <h3 class="qa-title">G1 · Facial Geometry Lock</h3>
+              <span class="qa-pill">4 / 4 PASS</span>
+            </div>
+            <p>Emerald-green irises, brow arch, sculpted cheekbones, lip proportions, and realistic film-grade skin pores remain consistent across front-3/4, rear-3/4 look-back, and profile two-shot framing.</p>
+            <div class="qa-bar"><span style="width: 97%;"></span></div>
+          </article>
+
+          <article class="qa-card">
+            <div class="qa-head">
+              <h3 class="qa-title">G2 · Micro-Prop Checksum</h3>
+              <span class="qa-pill">100% LOCKED</span>
+            </div>
+            <p>The signature brushed-gold hollow triangular left-lapel pin, small pearl stud earrings, and tight center-parted dark-brown low bun survive every lighting shift and angle change.</p>
+            <div class="qa-bar"><span style="width: 100%;"></span></div>
+          </article>
+
+          <article class="qa-card">
+            <div class="qa-head">
+              <h3 class="qa-title">G3 · Wardrobe Layering Delta</h3>
+              <span class="qa-pill">VERIFIED</span>
+            </div>
+            <p>Shot 02 layers an unbuttoned wet slate-black trench coat over the charcoal blazer and ivory silk blouse without erasing inner lapel geometry or collar drape.</p>
+            <div class="qa-bar"><span style="width: 98%;"></span></div>
+          </article>
+
+          <article class="qa-card">
+            <div class="qa-head">
+              <h3 class="qa-title">G4 · Hand &amp; Dual-Actor Anatomy</h3>
+              <span class="qa-pill">ZERO DEFECTS</span>
+            </div>
+            <p>Shot 03 maintains a clean natural 5-finger grip on the sealed crimson dossier; Shot 04 delivers aligned eye-lines and proportional spacing between rival leads in narrow 9:16 width.</p>
+            <div class="qa-bar"><span style="width: 96%;"></span></div>
+          </article>
+
+          <article class="qa-card">
+            <div class="qa-head">
+              <h3 class="qa-title">G5 · Text &amp; Watermark Hygiene</h3>
+              <span class="qa-pill">ZERO NOISE</span>
+            </div>
+            <p>Zero garbled dossier printing, zero floating hotel room digits, zero stock watermarks or black pillarbox borders across all four master frames.</p>
+            <div class="qa-bar"><span style="width: 100%;"></span></div>
+          </article>
+
+          <article class="qa-card">
+            <div class="qa-head">
+              <h3 class="qa-title">I2V Pipeline Readiness</h3>
+              <span class="qa-pill">SOP READY</span>
+            </div>
+            <p>Every frame keeps eyes inside the upper-middle 35%–52% vertical safe band, leaving bottom captions and right-hand platform icons completely clear of performance beats.</p>
+            <div class="qa-bar"><span style="width: 100%;"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>Vertical Short-Drama AIGC Lookbook · Reference-Anchored Nano Banana Storyboard &amp; I2V Handoff System</div>
+      <div>
+        <a href="https://github.com/Sealkeeper/shortdrama-aigc-lookbook" target="_blank" rel="noopener noreferrer" style="color: var(--gold);">GitHub Repository ↗</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/Sealkeeper/shortdrama-aigc-lookbook/blob/main/docs/CONSISTENCY_BIBLE.md" target="_blank" rel="noopener noreferrer" style="color: var(--text-muted);">Production Consistency Bible ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lightbox-dialog">
+      <div class="lightbox-media">
+        <img id="lbImg" src="assets/shot_01_boardroom.webp" alt="Expanded storyboard frame" />
+        <div class="safezone-overlay">
+          <div class="sz-eyes"></div>
+          <div class="sz-rail">UI RAIL</div>
+          <div class="sz-bottom">SUBTITLE ZONE (18%)</div>
+        </div>
+      </div>
+      <div class="lightbox-side">
+        <div class="lightbox-top">
+          <div>
+            <div class="section-kicker" id="lbBeat">Shot 01 · Anchor Frame</div>
+            <h3 id="lbTitle" style="margin: 0; font-size: 1.2rem; color: #fff;">High-Rise Boardroom Confrontation</h3>
+          </div>
+          <button type="button" class="lightbox-close" id="lbClose" aria-label="Close lightbox">&times;</button>
+        </div>
+        <p id="lbDesc" style="margin: 0; font-size: 0.88rem; color: var(--text-muted);"></p>
+        <div class="spec-strip" id="lbSpecs" style="grid-template-columns: repeat(2, minmax(0, 1fr));"></div>
+        <div class="i2v-box">
+          <label>I2V Motion Directive</label>
+          <p id="lbMotion"></p>
+        </div>
+        <div class="lightbox-nav">
+          <button type="button" class="btn-ghost" id="lbPrev" style="flex: 1; justify-content: center;">← Previous Shot</button>
+          <button type="button" class="btn-ghost" id="lbNext" style="flex: 1; justify-content: center;">Next Shot →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const MASTER_ANCHOR = [
+        "Reference Anchor: CHAR_ELENA_VANCE_V1 (Shot 01 Master Lock)",
+        "Late 20s Caucasian woman (Elena Vance), sharp emerald-green eyes, sculpted high cheekbones,",
+        "subtle natural skin texture with realistic pores, sleek dark-brown hair pulled back into a",
+        "tight neat center-parted low bun, small classic white pearl stud earrings.",
+        "Wardrobe Base: tailored charcoal wool blazer over a crisp ivory silk blouse, with a",
+        "distinctive small brushed-gold hollow triangular geometric lapel pin on her left blazer lapel."
+      ].join("\n");
+
+      const MASTER_NEGATIVE = [
+        "NO readable text, NO subtitles, NO logos, NO watermarks, NO film borders, NO split screen,",
+        "NO garbled letters on documents or props, NO plastic airbrushed skin, NO CGI/3D gloss,",
+        "NO extra fingers, NO fused knuckles, NO asymmetrical eyes, NO loose bangs or altered hair,",
+        "NO missing gold triangular lapel pin, NO distorted background pedestrians."
+      ].join("\n");
+
+      const SHOTS = [
+        {
+          id: "shot-01",
+          code: "SHOT 01",
+          role: "Identity Anchor",
+          title: "High-Rise Boardroom Confrontation",
+          shortTitle: "Boardroom Anchor",
+          subtitle: "Canonical Master Keyframe · Manhattan Skyscraper Twilight",
+          img: "assets/shot_01_boardroom.webp",
+          lens: "85mm Anamorphic",
+          framing: "Tight MCU",
+          lighting: "Cool Twilight Blue",
+          qaScore: "QA PASS · 10/10",
+          tags: ["85mm MCU", "REF_ID_001", "Cool Twilight"],
+          desc: "Establishes Elena Vance's immutable facial geometry, sleek low bun, pearl studs, charcoal blazer, ivory blouse, and brushed-gold hollow triangular lapel pin against blurred Manhattan skyscraper glass bokeh.",
+          anchorPrompt: MASTER_ANCHOR,
+          scenePrompt: [
+            "Tight medium close-up (85mm anamorphic lens), slightly off-center looking intently toward",
+            "camera-left with controlled fury and icy composure during a tense executive boardroom",
+            "confrontation. Floor-to-ceiling skyscraper glass wall at night, cool steel-blue twilight",
+            "and blurred Manhattan city bokeh lights behind her. Rim light outlines jawline and hair bun;",
+            "soft cool key light on face. 35mm anamorphic film photography, shallow depth of field,",
+            "subtle film grain, HBO Succession / Billions prestige drama color grade. Vertical 9:16."
+          ].join("\n"),
+          negativePrompt: MASTER_NEGATIVE,
+          i2v: {
+            mode: "Start-Frame Only · 4.0s Clip",
+            camera: "Ultra-slow 3% tripod push-in along 85mm optical axis; locked horizon with zero wobble.",
+            acting: "Controlled inhale, subtle jaw clench, sharp 2-degree off-camera eye lock toward camera-left.",
+            environment: "Micro shimmer in distant skyscraper bokeh lights; rock-solid glass mullions and lapel pin specular."
+          }
+        },
+        {
+          id: "shot-02",
+          code: "SHOT 02",
+          role: "Weather & Coat Delta",
+          title: "Manhattan Rain-Soaked Neon Alley",
+          shortTitle: "Rain-Soaked Alley",
+          subtitle: "Reference-Locked Exterior Stress Test · Neo-Noir Wet Asphalt",
+          img: "assets/shot_02_rain_alley.webp",
+          lens: "50mm Anamorphic",
+          framing: "Medium Shot",
+          lighting: "Neo-Noir Rain / Neon",
+          qaScore: "QA PASS · 10/10",
+          tags: ["50mm MS", "Coat Layering", "Rain / Neon"],
+          desc: "Proves wardrobe layering continuity: an unbuttoned rain-dampened dark slate trench coat drapes over her charcoal blazer while preserving the ivory blouse drape and gold triangular lapel pin under falling rain.",
+          anchorPrompt: MASTER_ANCHOR + "\n\nReference Input: shot_01_boardroom.webp (Strict facial, hair, pearl stud & lapel pin lock).",
+          scenePrompt: [
+            "Medium shot (50mm anamorphic lens) on a rain-slicked Manhattan side street at night.",
+            "Outer Layer Delta: open rain-dampened dark slate-black tailored trench coat layered OVER",
+            "her charcoal wool blazer so the inner lapel and brushed-gold hollow triangular pin stay",
+            "clearly visible. Few rain-dampened stray hairs near temple; guarded resolve looking toward",
+            "camera-right. Visible falling rain streaks catching streetlights, steam, blurred yellow",
+            "Manhattan taxi, amber/crimson/cyan neon reflections on wet pavement. Vertical 9:16."
+          ].join("\n"),
+          negativePrompt: MASTER_NEGATIVE,
+          i2v: {
+            mode: "Start-Frame Only · 4.5s Clip",
+            camera: "Subtle stabilized handheld breathing drift; slow 2% lateral creep right.",
+            acting: "Guarded eye-scan toward camera-right, faint breath condensation, rain-dampened temple wisps fluttering.",
+            environment: "Continuous diagonal falling rain streaks, drifting street steam, blurred cab headlights sliding across wet asphalt."
+          }
+        },
+        {
+          id: "shot-03",
+          code: "SHOT 03",
+          role: "OTS Reveal & Prop",
+          title: "Luxury Penthouse Confidential Reveal",
+          shortTitle: "Penthouse Reveal",
+          subtitle: "Rear 3/4 Over-the-Shoulder Cliffhanger · Warm Golden Tungsten",
+          img: "assets/shot_03_penthouse_reveal.webp",
+          lens: "50mm Anamorphic",
+          framing: "Over-the-Shoulder MS",
+          lighting: "Warm Amber Tungsten",
+          qaScore: "QA PASS · 10/10",
+          tags: ["50mm OTS", "5-Finger Prop Grip", "Warm Amber"],
+          desc: "Validates extreme lighting polarity shift (cool blue to warm tungsten) and rear 3/4 angle consistency: Elena glances coldly back over her shoulder gripping a blank crimson sealed dossier with clean 5-finger anatomy.",
+          anchorPrompt: MASTER_ANCHOR + "\n\nReference Input: shot_01_boardroom.webp (Strict facial, bun, pearl stud & lapel pin lock in side perspective).",
+          scenePrompt: [
+            "Medium shot (50mm anamorphic lens) inside an opulent dark-wood and black-marble Manhattan",
+            "penthouse at night under warm golden amber tungsten floor lamps. Suspense cliffhanger",
+            "framing: torso angled three-quarters away, turning her head sharply back over her left",
+            "shoulder into the lens with a cold, calculating gaze. Natural 5-finger grip holding a matte",
+            "crimson-red sealed confidential dossier with dark red ribbon and brass clasp (completely",
+            "blank cover, zero text). Soft-focus warm interior & night skyline glass. Vertical 9:16."
+          ].join("\n"),
+          negativePrompt: MASTER_NEGATIVE + "\nNO text or printing on the crimson dossier cover, NO extra fingers on folder edge.",
+          i2v: {
+            mode: "Start + End Frame · 4.0s Cliffhanger",
+            camera: "Deliberate 5-degree slow arc-left parallax tightening slightly on Elena's emerald eyes.",
+            acting: "Head completes sharp icy turn from profile to direct camera eye-lock; hand stays firmly anchored on crimson dossier.",
+            environment: "Warm architectural tungsten glow remains flicker-free; subtle glass city lights hold depth separation."
+          }
+        },
+        {
+          id: "shot-04",
+          code: "SHOT 04",
+          role: "Two-Shot Blocking",
+          title: "Luxury Hotel Corridor Confrontation",
+          shortTitle: "Hotel Two-Shot",
+          subtitle: "Multi-Character Vertical Blocking · Locked Eye-Line Tension",
+          img: "assets/shot_04_two_shot_confrontation.webp",
+          lens: "40mm Anamorphic",
+          framing: "Medium Two-Shot",
+          lighting: "Warm Sconce Contrast",
+          qaScore: "QA PASS · 10/10",
+          tags: ["40mm 2-Shot", "Dual Blocking", "Eye-Line Lock"],
+          desc: "Demonstrates high-stakes multi-character consistency inside narrow 9:16 vertical framing: Elena maintains exact identity and lapel pin placement while confronting a dark-navy suited corporate rival eye-to-eye.",
+          anchorPrompt: MASTER_ANCHOR + "\n\nReference Input: shot_01_boardroom.webp (Elena anchored right; secondary male rival introduced left).",
+          scenePrompt: [
+            "Dramatic cinematic medium two-shot (40mm anamorphic lens) framed tightly for 9:16 vertical",
+            "storytelling inside a dimly lit upscale Manhattan luxury hotel corridor at night with dark",
+            "walnut wall paneling and receding warm brass wall sconces. Left frame: authoritative mid-30s",
+            "Caucasian male rival in tailored dark navy wool suit, white shirt, burgundy-navy silk tie,",
+            "angled 3/4 profile glaring with menace. Right frame: Elena Vance angled 3/4 profile facing",
+            "him eye-to-eye with raised chin and unyielding composure. 35mm prestige drama film look."
+          ].join("\n"),
+          negativePrompt: MASTER_NEGATIVE + "\nNO hotel room numbers with garbled digits, NO facial blending between male rival and Elena.",
+          i2v: {
+            mode: "Start-Frame Only · 5.0s Dialogue Beat",
+            camera: "Slow linear dolly-in down the walnut corridor centerline toward the tension gap between both faces.",
+            acting: "Rival leans slightly forward delivering quiet threat; Elena holds unblinking locked eye-line with subtle defiant chin lift.",
+            environment: "Receding warm brass sconces preserve soft anamorphic bokeh with zero corridor perspective warping."
+          }
+        }
+      ];
+
+      let activeIndex = 0;
+      let lightboxIndex = 0;
+
+      const galleryGrid = document.getElementById("galleryGrid");
+      const inspectorTabs = document.getElementById("inspectorTabs");
+      const inspectorImg = document.getElementById("inspectorImg");
+      const inspTitle = document.getElementById("inspTitle");
+      const inspSubtitle = document.getElementById("inspSubtitle");
+      const inspStatus = document.getElementById("inspStatus");
+      const inspSpecs = document.getElementById("inspSpecs");
+      const promptAnchorCode = document.getElementById("promptAnchorCode");
+      const promptSceneCode = document.getElementById("promptSceneCode");
+      const promptNegCode = document.getElementById("promptNegCode");
+      const i2vGrid = document.getElementById("i2vGrid");
+
+      const lightbox = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lbImg");
+      const lbBeat = document.getElementById("lbBeat");
+      const lbTitle = document.getElementById("lbTitle");
+      const lbDesc = document.getElementById("lbDesc");
+      const lbSpecs = document.getElementById("lbSpecs");
+      const lbMotion = document.getElementById("lbMotion");
+
+      function renderGallery() {
+        galleryGrid.innerHTML = SHOTS.map((shot, idx) => `
+          <article class="shot-card ${idx === activeIndex ? "is-selected" : ""}" data-index="${idx}">
+            <div class="shot-frame" data-select="${idx}" title="Select ${shot.code} for prompt breakdown">
+              <img src="${shot.img}" alt="${shot.code} — ${shot.title}" loading="eager" decoding="async" />
+              <div class="safezone-overlay">
+                <div class="sz-eyes"></div>
+                <div class="sz-rail">UI RAIL</div>
+                <div class="sz-bottom">SUBTITLE ZONE (18%)</div>
+              </div>
+              <div class="shot-badge-row">
+                <span class="badge-dark">${shot.code}</span>
+                <span class="badge-dark badge-gold">${shot.role}</span>
+              </div>
+              <button type="button" class="zoom-fab" data-zoom="${idx}" aria-label="Open ${shot.code} in lightbox">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="20" y1="20" x2="16.2" y2="16.2" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </button>
+            </div>
+            <div class="shot-meta">
+              <h3 class="shot-title">${shot.shortTitle}</h3>
+              <p class="shot-desc">${shot.desc}</p>
+              <div class="shot-tags">
+                ${shot.tags.map((t) => `<span class="tag-chip">${t}</span>`).join("")}
+              </div>
+              <div class="shot-actions">
+                <button type="button" class="shot-btn shot-btn--primary" data-inspect="${idx}">Inspect Prompts</button>
+                <button type="button" class="shot-btn" data-zoom="${idx}">Zoom 9:16</button>
+              </div>
+            </div>
+          </article>
+        `).join("");
+      }
+
+      function renderTabs() {
+        inspectorTabs.innerHTML = SHOTS.map((shot, idx) => `
+          <button type="button" role="tab" aria-selected="${idx === activeIndex}" class="tab-btn ${idx === activeIndex ? "is-active" : ""}" data-tab="${idx}">
+            ${shot.code} · ${shot.shortTitle}
+          </button>
+        `).join("");
+      }
+
+      function renderInspector(idx) {
+        activeIndex = idx;
+        const shot = SHOTS[idx];
+
+        document.querySelectorAll(".shot-card").forEach((el, i) => {
+          el.classList.toggle("is-selected", i === idx);
+        });
+        document.querySelectorAll(".tab-btn").forEach((el, i) => {
+          el.classList.toggle("is-active", i === idx);
+          el.setAttribute("aria-selected", String(i === idx));
+        });
+
+        inspectorImg.src = shot.img;
+        inspectorImg.alt = `${shot.code} — ${shot.title}`;
+        inspTitle.textContent = `${shot.code} — ${shot.title}`;
+        inspSubtitle.textContent = shot.subtitle;
+        inspStatus.textContent = shot.qaScore;
+
+        inspSpecs.innerHTML = `
+          <div class="spec-box"><span>Optical Lens</span><strong>${shot.lens}</strong></div>
+          <div class="spec-box"><span>Framing</span><strong>${shot.framing}</strong></div>
+          <div class="spec-box"><span>Lighting</span><strong>${shot.lighting}</strong></div>
+          <div class="spec-box"><span>Aspect Ratio</span><strong>9:16 (756×1344)</strong></div>
+        `;
+
+        promptAnchorCode.textContent = shot.anchorPrompt;
+        promptSceneCode.textContent = shot.scenePrompt;
+        promptNegCode.textContent = shot.negativePrompt;
+
+        i2vGrid.innerHTML = `
+          <div class="i2v-box"><label>I2V Handoff Mode</label><p>${shot.i2v.mode}</p></div>
+          <div class="i2v-box"><label>Camera Motion Curve</label><p>${shot.i2v.camera}</p></div>
+          <div class="i2v-box"><label>Subject Micro-Acting</label><p>${shot.i2v.acting}</p></div>
+          <div class="i2v-box"><label>Ambient Physics &amp; Lock</label><p>${shot.i2v.environment}</p></div>
+        `;
+      }
+
+      function openLightbox(idx) {
+        lightboxIndex = idx;
+        const shot = SHOTS[idx];
+        lbImg.src = shot.img;
+        lbImg.alt = `${shot.code} — ${shot.title}`;
+        lbBeat.textContent = `${shot.code} · ${shot.role}`;
+        lbTitle.textContent = shot.title;
+        lbDesc.textContent = shot.desc;
+        lbSpecs.innerHTML = `
+          <div class="spec-box"><span>Optical Lens</span><strong>${shot.lens}</strong></div>
+          <div class="spec-box"><span>Lighting</span><strong>${shot.lighting}</strong></div>
+          <div class="spec-box"><span>Framing</span><strong>${shot.framing}</strong></div>
+          <div class="spec-box"><span>I2V Mode</span><strong>${shot.i2v.mode}</strong></div>
+        `;
+        lbMotion.textContent = `${shot.i2v.camera} ${shot.i2v.acting}`;
+        lightbox.classList.add("is-open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("is-open");
+        document.body.style.overflow = "";
+      }
+
+      // Initialize UI
+      renderGallery();
+      renderTabs();
+      renderInspector(0);
+
+      // Gallery clicks
+      galleryGrid.addEventListener("click", (e) => {
+        const zoomBtn = e.target.closest("[data-zoom]");
+        if (zoomBtn) {
+          e.stopPropagation();
+          openLightbox(Number(zoomBtn.dataset.zoom));
+          return;
+        }
+        const inspectBtn = e.target.closest("[data-inspect]");
+        if (inspectBtn) {
+          renderInspector(Number(inspectBtn.dataset.inspect));
+          document.getElementById("inspector").scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
+        const selectEl = e.target.closest("[data-select]");
+        if (selectEl) {
+          renderInspector(Number(selectEl.dataset.select));
+        }
+      });
+
+      // Tabs clicks
+      inspectorTabs.addEventListener("click", (e) => {
+        const tab = e.target.closest("[data-tab]");
+        if (tab) renderInspector(Number(tab.dataset.tab));
+      });
+
+      // Accordion toggles
+      const accordionStack = document.getElementById("accordionStack");
+      const toggleAllAccBtn = document.getElementById("toggleAllAccBtn");
+
+      function syncToggleAllLabel() {
+        const items = [...accordionStack.querySelectorAll(".acc-item")];
+        const allOpen = items.every((item) => item.classList.contains("is-open"));
+        toggleAllAccBtn.textContent = allOpen ? "Collapse All Panels" : "Expand All Panels";
+      }
+
+      accordionStack.addEventListener("click", (e) => {
+        const trigger = e.target.closest(".acc-trigger");
+        if (trigger) {
+          const item = trigger.closest(".acc-item");
+          const isOpen = item.classList.toggle("is-open");
+          trigger.setAttribute("aria-expanded", String(isOpen));
+          syncToggleAllLabel();
+          return;
+        }
+        const copyBtn = e.target.closest(".copy-btn");
+        if (copyBtn) {
+          const targetId = copyBtn.dataset.copyTarget;
+          const text = document.getElementById(targetId).textContent;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).catch(() => {});
+          }
+          const original = copyBtn.textContent;
+          copyBtn.textContent = "Copied ✓";
+          setTimeout(() => { copyBtn.textContent = original; }, 1400);
+        }
+      });
+
+      toggleAllAccBtn.addEventListener("click", () => {
+        const items = [...accordionStack.querySelectorAll(".acc-item")];
+        const allOpen = items.every((item) => item.classList.contains("is-open"));
+        items.forEach((item) => {
+          item.classList.toggle("is-open", !allOpen);
+          item.querySelector(".acc-trigger").setAttribute("aria-expanded", String(!allOpen));
+        });
+        syncToggleAllLabel();
+      });
+
+      // Safe-zone toggle
+      const toggleSafezoneBtn = document.getElementById("toggleSafezoneBtn");
+      toggleSafezoneBtn.addEventListener("click", () => {
+        const active = document.body.classList.toggle("show-safezones");
+        toggleSafezoneBtn.classList.toggle("is-active", active);
+        toggleSafezoneBtn.setAttribute("aria-pressed", String(active));
+      });
+
+      // Lightbox bindings
+      document.getElementById("inspectorThumb").addEventListener("click", () => openLightbox(activeIndex));
+      document.getElementById("openLightboxFromInspector").addEventListener("click", () => openLightbox(activeIndex));
+      document.getElementById("lbClose").addEventListener("click", closeLightbox);
+      document.getElementById("lbPrev").addEventListener("click", () => openLightbox((lightboxIndex + SHOTS.length - 1) % SHOTS.length));
+      document.getElementById("lbNext").addEventListener("click", () => openLightbox((lightboxIndex + 1) % SHOTS.length));
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (!lightbox.classList.contains("is-open")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") openLightbox((lightboxIndex + SHOTS.length - 1) % SHOTS.length);
+        if (e.key === "ArrowRight") openLightbox((lightboxIndex + 1) % SHOTS.length);
+      });
+    })();
+  </script>
+</body>
+</html>
